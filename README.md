@@ -1,12 +1,10 @@
 # 👋 Hi, I'm Mohammad Alsharawi
 
-### AI Engineer | Backend Developer
+### AI Engineer & Backend Developer
+**Laravel • PHP • Python • Machine Learning • LLMs**
 
-**Laravel • PHP • Python • AI • Machine Learning • LLMs**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1A233A?style=for-the-badge&logo=vercel)](https://mohammad-alsharawi-portfolio.vercel.app/)
-
-[![Email](https://img.shields.io/badge/Email-Contact-C5A059?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eng.mohammadalsharawi@gmail.com)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-1A233A?style=for-the-badge)](https://mohammad-alsharawi-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/✉️_Email-Contact_Me-C5A059?style=for-the-badge)](mailto:eng.mohammadalsharawi@gmail.com)
 
 ---
 
@@ -16,78 +14,112 @@ I'm an AI Engineer and Backend Developer passionate about building scalable appl
 
 - 🎓 Informatics & Communications Engineering student – AI Major.
 - 💻 Backend Developer specializing in Laravel, PHP, MySQL, and REST APIs.
-- 🤖 Exploring Machine Learning, Deep Learning, and LLMs.
+- 🤖 Interested in Machine Learning, Deep Learning, and LLMs.
 - 👨‍🏫 Laravel Backend Trainer, mentoring 20+ trainees.
 - 📋 Experienced in Project Management and leading development teams.
 
+---
+
 ## 🛠️ Tech Stack
 
-**Backend:** PHP, Laravel, MySQL, Filament, REST APIs, Sanctum, Eloquent ORM.
+**Backend Development**
 
-**AI & ML:** Python, Machine Learning, Deep Learning, NLP, Computer Vision, LLMs, Generative AI.
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Filament](https://img.shields.io/badge/Filament-EBB52D?style=flat-square&logo=laravel&logoColor=black)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 
-**Tools:** Git, GitHub, GitLab, Postman.
+**Artificial Intelligence**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-00897B?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
 
 ## 💼 Featured Projects
 
-### Blink Advertising ERP
+### 🎨 Digital Art Exhibition – Art Expo
 **Project Manager**
 
-ERP system for managing advertising campaigns, bookings, digital screens, outdoor billboards, and analytics.
+A digital platform supporting the digital arts community, sponsored by the Ministry of Culture.
 
-### Dual-Workspace ERP
-**Full-Stack Developer & Project Manager**
+- Exhibitor registration and management.
+- Event and workshop enrollment.
+- Voting and interactive features.
+- Development team coordination and project delivery.
 
-Centralized management platform integrating agency and exhibition operations, including finance, employees, volunteers, and tasks.
+[![Visit Art Expo](https://img.shields.io/badge/Explore_Art_Expo-Visit_Website-1A233A?style=for-the-badge)](https://art-expo.moc.gov.sy/)
 
-### Digital Art Exhibition – Art Expo
-**Project Manager**
-
-A digital platform supporting exhibitors, event registration, voting, workshops, and lectures.
-
-🔗 [Visit Art Expo](https://art-expo.moc.gov.sy/)
-
-### Rifad Educational Platform
+### 🎓 Rifad Educational Platform
 **Backend Developer**
 
-Educational platform featuring course management, REST APIs, authentication, role-based access, and administrative dashboards.
+An educational platform supporting teachers, students, and educational programs.
 
-🔗 [Visit Rifad](https://www.rifad.org/)
+- Laravel REST API development.
+- Authentication and role-based access control.
+- Course and educational content management.
+- Administrative dashboards.
 
-### All New Tech
+[![Visit Rifad](https://img.shields.io/badge/Explore_Rifad-Visit_Website-C5A059?style=for-the-badge)](https://www.rifad.org/)
+
+### 💻 All New Tech
 **Backend Developer**
 
-Laravel backend and administration system with multilingual content management and location-based services.
+A technology solutions platform featuring a scalable backend and administration system.
 
-🔗 [Visit All New Tech](https://www.allnewtech.co.uk/)
+- Laravel API development.
+- Filament administration dashboard.
+- Multilingual content management.
+- Location services using Leaflet and OpenStreetMap.
 
-## 👨‍🏫 Experience
+[![Visit All New Tech](https://img.shields.io/badge/Explore_All_New_Tech-Visit_Website-1A233A?style=for-the-badge)](https://www.allnewtech.co.uk/)
+
+---
+
+## 👨‍🏫 Experience & Leadership
 
 **Laravel Backend Trainer – Aqavia**
-- Delivered hands-on Laravel training.
-- Mentored 20 trainees through practical projects.
-- Covered MVC, MySQL, APIs, authentication, and authorization.
+
+- Delivered practical Laravel training.
+- Mentored 20 trainees through hands-on projects.
+- Covered MVC, MySQL, REST APIs, authentication, and authorization.
 
 **Project Management**
+
 - Led development teams from planning to deployment.
-- Managed requirements, workflows, and technical delivery.
+- Managed technical requirements and development workflows.
+- Coordinated teams and project delivery.
+
+---
 
 ## 🎓 Education
 
-**Arab International University (AIU)**
+**Arab International University – AIU**
 
 B.Sc. in Informatics & Communications Engineering  
 Artificial Intelligence Major | Expected Graduation: 2027
 
-## 🌍 Let's Connect
+---
 
-I'm always open to collaborating on backend development, AI solutions, and innovative software projects.
+## 🤝 Let's Connect
 
-📧 eng.mohammadalsharawi@gmail.com
+Always open to interesting collaborations, innovative ideas, and opportunities in Backend Development and Artificial Intelligence.
 
-🌐 [Portfolio](https://mohammad-alsharawi-portfolio.vercel.app/)
-
-💼 [GitHub](https://github.com/MohammadAlsharawi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1A233A?style=for-the-badge&logo=vercel&logoColor=white)](https://mohammad-alsharawi-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-alsharawi/)
+[![Email](https://img.shields.io/badge/Email-C5A059?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eng.mohammadalsharawi@gmail.com)
 
 ---
 
