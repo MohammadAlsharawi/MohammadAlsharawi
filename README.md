@@ -3,8 +3,6 @@
 
 Laravel · PHP · Python · Machine Learning · Deep Learning · LLMs
 
-[Portfolio](https://mohammad-alsharawi-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mohammad-alsharawi/) · [Email](mailto:eng.mohammadalsharawi@gmail.com)
-
 ---
 
 ## 👨‍💻 About Me
