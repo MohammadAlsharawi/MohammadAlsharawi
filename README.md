@@ -1,4 +1,4 @@
-# Mohammad Alsharawi
+# 👋 Mohammad Alsharawi
 ### AI Engineer | Backend Developer
 
 Laravel · PHP · Python · Machine Learning · Deep Learning · LLMs
@@ -7,17 +7,17 @@ Laravel · PHP · Python · Machine Learning · Deep Learning · LLMs
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
 I'm an AI Engineer and Backend Developer focused on building scalable software systems and intelligent applications.
 
-- Informatics & Communications Engineering student, specializing in Artificial Intelligence.
-- Backend development with Laravel, PHP, MySQL, and RESTful APIs.
-- Experience with Machine Learning, Deep Learning, NLP, Computer Vision, and LLMs.
-- Laravel Backend Trainer with experience mentoring 20+ trainees.
-- Experienced in technical project management and development team leadership.
+- 🎓 Informatics & Communications Engineering student, specializing in Artificial Intelligence.
+- 💻 Backend development with Laravel, PHP, MySQL, and RESTful APIs.
+- 🤖 Experience with Machine Learning, Deep Learning, NLP, Computer Vision, and LLMs.
+- 👨‍🏫 Laravel Backend Trainer with experience mentoring 20+ trainees.
+- 📋 Experienced in technical project management and development team leadership.
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 **Backend Development**
 - PHP, Laravel, MySQL, Eloquent ORM, Filament
@@ -35,9 +35,9 @@ I'm an AI Engineer and Backend Developer focused on building scalable software s
 - Postman
 - Stripe, PayPal, Third-Party API Integrations
 
-## Featured Projects
+## 💼 Featured Projects
 
-### Digital Art Exhibition – Art Expo
+### 🎨 Digital Art Exhibition – Art Expo
 **Project Manager**
 
 A digital platform supporting the digital arts community in Syria, sponsored by the Ministry of Culture.
@@ -49,7 +49,7 @@ A digital platform supporting the digital arts community in Syria, sponsored by 
 
 Website: [art-expo.moc.gov.sy](https://art-expo.moc.gov.sy/)
 
-### Rifad Educational Platform
+### 🎓 Rifad Educational Platform
 **Backend Developer**
 
 An educational platform supporting teachers, students, and educational programs.
@@ -61,7 +61,7 @@ An educational platform supporting teachers, students, and educational programs.
 
 Website: [rifad.org](https://www.rifad.org/)
 
-### All New Tech
+### 💻 All New Tech
 **Backend Developer**
 
 A technology solutions platform with a scalable backend and administration system.
@@ -73,17 +73,15 @@ A technology solutions platform with a scalable backend and administration syste
 
 Website: [allnewtech.co.uk](https://www.allnewtech.co.uk/)
 
-
 ---
 
-## Contact
+## 📬 Contact
 
 I'm open to collaborating on software engineering projects, backend systems, and AI-driven solutions.
 
-- Email: eng.mohammadalsharawi@gmail.com
-- Portfolio: [mohammad-alsharawi-portfolio.vercel.app](https://mohammad-alsharawi-portfolio.vercel.app/)
-- LinkedIn: [Mohammad Alsharawi](https://www.linkedin.com/in/mohammad-alsharawi/)
-- GitHub: [MohammadAlsharawi](https://github.com/MohammadAlsharawi)
+- 📧 Email: eng.mohammadalsharawi@gmail.com
+- 🌐 Portfolio: [mohammad-alsharawi-portfolio.vercel.app](https://mohammad-alsharawi-portfolio.vercel.app/)
+- 💼 LinkedIn: [Mohammad Alsharawi](https://www.linkedin.com/in/mohammad-alsharawi/)
 
 ---
 
