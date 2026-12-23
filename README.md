@@ -73,33 +73,6 @@ A technology solutions platform with a scalable backend and administration syste
 
 Website: [allnewtech.co.uk](https://www.allnewtech.co.uk/)
 
-## Experience
-
-**Laravel Backend Trainer | Aqavia**
-- Delivered practical Laravel Backend Development training.
-- Mentored and supervised 20 trainees.
-- Covered MVC, Eloquent ORM, MySQL, authentication, authorization, and REST APIs.
-- Provided code reviews and technical guidance.
-
-**Project Management**
-- Led development teams from planning to deployment.
-- Managed technical requirements, priorities, and workflows.
-- Coordinated cross-functional teams and project delivery.
-
-## Education
-
-**Arab International University (AIU)**  
-B.Sc. in Informatics & Communications Engineering  
-Major: Artificial Intelligence  
-Expected Graduation: 2027
-
-## Certifications & Training
-
-- Machine Learning & Deep Learning Specialization – Coursera.
-- Artificial Intelligence Certificate – Emirates Camp.
-- CompTIA A+.
-- Cybersecurity Fundamentals.
-- Java and ASP.NET Web Forms.
 
 ---
 
