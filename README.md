@@ -40,11 +40,6 @@ I'm an AI Engineer and Backend Developer focused on building scalable software s
 
 A digital platform supporting the digital arts community in Syria, sponsored by the Ministry of Culture.
 
-- Exhibitor registration and management.
-- Event, workshop, and lecture enrollment.
-- Voting and interactive features.
-- Development team coordination and project delivery.
-
 Website: [art-expo.moc.gov.sy](https://art-expo.moc.gov.sy/)
 
 ### 🎓 Rifad Educational Platform
@@ -52,22 +47,12 @@ Website: [art-expo.moc.gov.sy](https://art-expo.moc.gov.sy/)
 
 An educational platform supporting teachers, students, and educational programs.
 
-- Laravel RESTful API development.
-- Secure authentication and role-based access control.
-- Course and educational content management.
-- Administrative dashboards and learning workflows.
-
 Website: [rifad.org](https://www.rifad.org/)
 
 ### 💻 All New Tech
 **Backend Developer**
 
 A technology solutions platform with a scalable backend and administration system.
-
-- Laravel API development.
-- Filament administration dashboard.
-- Multilingual content management.
-- Location services using Leaflet and OpenStreetMap.
 
 Website: [allnewtech.co.uk](https://www.allnewtech.co.uk/)
 
